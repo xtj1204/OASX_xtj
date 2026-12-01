@@ -25,10 +25,15 @@ final Map<String, String> _cn_find_jade_config = {
   // [AI-2026-11-15] 新增：邀请成功的后续行为、执行完切回的账号、以及只读的邀请状态
   'continue_after_invited': '邀请成功后继续切换小号',
   'continue_after_invited_help': '勾选：邀请成功后继续切下一个小号；不勾选：一旦邀请成功就停止切号',
+  // [AI-2026-12-01] 新增：多实例共用同一大号时，共享本时间段的邀请状态
+  'share_invite': '共享大号邀请状态',
+  'share_invite_help':
+      '勾选：与其他实例共用「大号本时间段是否已邀」的记录，避免重复邀请同一个大号；不勾选：只按本机记录判断。需要共用的实例都要勾选',
   'return_account': '执行完任务切回账号',
   'return_account_help': '任务结束后切回该账号，配置方式与小号一致；角色名留空则不切回',
   'invite_status': '邀请状态',
-  'invite_status_help': '最近一轮寻找协作的结果（已邀请 / 邀请失败 / 无协作 / 无需邀请），多种协作类型分行显示',
+  'invite_status_help':
+      '最近一轮寻找协作的结果（已邀请 / 邀请失败 / 无协作 / 无需邀请）。勾选共享时，「无需邀请」后会附带原因，例如「oas3 正在邀请」；多种协作类型分行显示',
   'character': '角色名',
   'login_character_config': '同一账号多个区服配置',
   'character_help': '小号-庭院左上角显示的那个，鉴于文字识别准确性不足，角色名搞点容易识别的',
